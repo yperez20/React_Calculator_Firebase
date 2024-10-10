@@ -1,5 +1,15 @@
 {
   "projects": {
     "default": "assignment-6-20581"
-  }
+  },
+  "targets": {
+    "assignment-6-20581": {
+      "hosting": {
+        "calculator": [
+          "assignment-6-20581"
+        ]
+      }
+    }
+  },
+  "etags": {}
 }
