@@ -22,5 +22,6 @@ pipelines:
           - echo $GOOGLE_APPLICATION_CREDENTIALS_JSON > firebase-key.json
           - export GOOGLE_APPLICATION_CREDENTIALS=$PWD/firebase-key.json
           - npm install -g firebase-tools
-          - firebase deploy --project $FIREBASE_PROJECT
+          - firebase target:apply hosting calculator assignment-6-20581
+          - firebase deploy --project assignment-6-20581
 
