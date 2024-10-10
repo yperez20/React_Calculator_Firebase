@@ -76,3 +76,7 @@ node_modules/
 .env
 
 cs3398bitbucketfirebase-firebase-adminsdk-abii1-48b7e14dbe.json
+
+# Firebase service account key
+assignment-6-20581-firebase-adminsdk-i12md-0d5b5766f3.json
+
