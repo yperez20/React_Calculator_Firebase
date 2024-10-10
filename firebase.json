@@ -1,6 +1,5 @@
 {
   "hosting": {
-    "target": "calculator",
     "public": "build",
     "ignore": [
       "firebase.json",
